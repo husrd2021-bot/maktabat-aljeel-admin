@@ -2,7 +2,7 @@
   "id": "./companies.html",
   "name": "توصيل مكتبت الجبل",
   "short_name": "توصيل الجبل",
-  "description": "طلبات وملفات شركات التوصيل والتجهيز في مكتبة الجبل",
+  "description": "طلبات وملفات شركات التوصيل والتجهيز في EHR",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./companies.html#partnerOrders",

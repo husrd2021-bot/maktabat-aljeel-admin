@@ -1,8 +1,8 @@
 {
   "id": "/maktabat-aljeel-admin/staff.html",
-  "name": "إدارة أقسام مكتبة الجبل",
+  "name": "إدارة أقسام EHR",
   "short_name": "أقسام الجبل",
-  "description": "إدارة منتجات قسمك في مكتبة الجبل",
+  "description": "إدارة منتجات قسمك في EHR",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./staff.html#products",

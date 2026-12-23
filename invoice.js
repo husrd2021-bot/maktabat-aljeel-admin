@@ -8,13 +8,13 @@
     doc.addFont('Amiri-Regular.ttf','Amiri','normal');
     doc.setFont('Amiri','normal');
     doc.setLanguage('ar-IQ-u-nu-latn');
-    doc.setProperties({title:'فاتورة - مكتبة الجبل',subject:'ملخص الطلب وليس إثبات دفع',author:'مكتبة الجبل',creator:'مكتبة الجبل'});
+    doc.setProperties({title:'فاتورة - EHR',subject:'ملخص الطلب وليس إثبات دفع',author:'EHR',creator:'EHR'});
     const green=[18,92,192],muted=[110,126,121];
     function arabic(text,x,y,size=12,color=green){doc.setFontSize(size);doc.setTextColor(...color);doc.setR2L(false);doc.text(String(text),x,y,{align:'right'});}
     function numeric(text,x,y,size=12,color=green){doc.setFontSize(size);doc.setTextColor(...color);doc.setR2L(false);doc.text(String(text),x,y,{align:'right'});}
     const money=n=>n.toLocaleString('ar-IQ-u-nu-latn');
     doc.setFillColor(...green);doc.rect(0,0,210,7,'F');
-    arabic('مكتبة الجبل',192,28,27);
+    arabic('EHR',192,28,27);
     arabic(options.isDemo?'فاتورة مشتريات تجريبية':'فاتورة مشتريات',192,40,14,muted);
     doc.setFillColor(235,243,255);doc.roundedRect(18,18,51,18,3,3,'F');
     arabic(options.isDemo?'نسخة تجريبية':'تفاصيل الطلب',63,29,14);
@@ -46,10 +46,10 @@
     y+=9;doc.setFillColor(235,243,255);doc.roundedRect(18,y,174,20,3,3,'F');
     arabic('المجموع الكلي',186,y+13,16);
     numeric(money(total),85,y+13,17);arabic('د.ع',41,y+13,12);
-    arabic('شكراً لاختيارك مكتبة الجبل',192,y+35,15);
+    arabic('شكراً لاختيارك EHR',192,y+35,15);
     arabic('هذه الفاتورة ملخص للطلب، وليست إثبات دفع.',192,y+46,11,muted);
     doc.setDrawColor(221,229,218);doc.line(18,277,192,277);
-    arabic('مكتبة الجبل | نقرأ اليوم، نصنع الغد',192,286,11,muted);
+    arabic('EHR | Engineering · Logistics · Workshop · Library',192,286,11,muted);
     numeric('1 / 1',34,286,10,muted);
     return doc;
   }
